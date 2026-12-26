@@ -35,4 +35,4 @@
 
 七、政策链接
 在线完整版隐私政策：
-https://raw.githubusercontent.com/miaofeng4296/game-privacy-policies/main/screwmaster-privacy.txt
+https://cdn.jsdelivr.net/gh/miaofeng4296/game-privacy-policies@main/screwmaster-privacy.txt
